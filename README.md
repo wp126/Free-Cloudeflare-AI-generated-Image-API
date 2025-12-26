@@ -77,26 +77,10 @@ This project lets you deploy your own **free AI image generation API** using Clo
 curl -X POST https://<your-worker-name>.<your-subdomain>.workers.dev \
   -H "Authorization: Bearer your-secret-api-key" \
   -H "Content-Type: application/json" \
-  -d '{"prompt": "A cute robot cooking breakfast"}' \
-  --output image.jpg
+  -d '{"prompt": "make image Couple Pose"}' \
+  -o response.json
 ```
 
-### 🌐 JavaScript Example
-```js
-const res = await fetch("https://<your-worker-name>.<your-subdomain>.workers.dev", {
-  method: "POST",
-  headers: {
-    "Authorization": "Bearer your-secret-api-key",
-    "Content-Type": "application/json",
-  },
-  body: JSON.stringify({ prompt: "A futuristic city in the clouds" }),
-});
-const blob = await res.blob();
-const img = document.createElement("img");
-img.src = URL.createObjectURL(blob);
-img.style.height = "500px";
-document.body.appendChild(img);
-```
 
 ---
 
